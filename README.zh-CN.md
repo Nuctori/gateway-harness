@@ -1070,4 +1070,4 @@ Gateway Harness 独立发布。
 
 ## 许可证
 
-MIT
+MITNC-1.0
